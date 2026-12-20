@@ -95,7 +95,7 @@ let e=false,idx=10,only=false,stars=[],draft={},cats,rx=/\[([^\]]+)\]/g
 const t=(a,b)=>e?b:a,n=x=>e?String(x):x.toLocaleString('fa-IR',{useGrouping:false}),txt=(id,a,b)=>$(id).textContent=t(a,b)
 try{stars=JSON.parse(localStorage.promptStars90||'[]')}catch{}
 const hosted=location.origin==='https://moe1979.github.io' && /^\/prompt-studio\/(index\.html)?$/.test(location.pathname);
-const statsAccount='';
+const statsAccount='moe1979-studio';
 function track(action){
  if(!hosted || !statsAccount || !navigator.onLine || navigator.globalPrivacyControl || navigator.doNotTrack==='1' || window.top!==window.self) return;
  try{
